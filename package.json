@@ -1,0 +1,21 @@
+{
+  "name": "card-game-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Config-driven framework for building stat-comparison card games",
+  "workspaces": [
+    "packages/*",
+    "modules/*",
+    "tools/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:core": "cd packages/core && npm run build",
+    "build:server": "cd packages/server && npm run build",
+    "build:mobile": "cd packages/mobile && npm run build",
+    "build:backoffice": "cd packages/backoffice && npm run build",
+    "build:all": "npm run build:core && npm run build:server && npm run build:mobile && npm run build:backoffice",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "validate-config": "ts-node packages/core/src/config/validate.ts"
+  }
+}

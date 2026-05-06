@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "lib": ["ES2020"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "paths": {
+      "@card-game/core": ["packages/core/src"],
+      "@card-game/core/*": ["packages/core/src/*"],
+      "@card-game/server": ["packages/server/src"],
+      "@card-game/server/*": ["packages/server/src/*"],
+      "@card-game/mobile": ["packages/mobile/src"],
+      "@card-game/mobile/*": ["packages/mobile/src/*"],
+      "@card-game/backoffice": ["packages/backoffice/src"],
+      "@card-game/backoffice/*": ["packages/backoffice/src/*"],
+      "@card-game/module-*": ["modules/*/src"]
+    }
+  },
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/server" },
+    { "path": "packages/mobile" },
+    { "path": "packages/backoffice" }
+  ],
+  "exclude": ["node_modules", "dist", "**/node_modules"]
+}

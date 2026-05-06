@@ -1,0 +1,14 @@
+{
+  "name": "@card-game/image-pipeline",
+  "version": "1.0.0",
+  "description": "AI-powered card image generation pipeline",
+  "scripts": {
+    "prompts": "ts-node generate-prompts.ts",
+    "data": "ts-node generate-data.ts",
+    "images": "python3 generate-images.py"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.0",
+    "typescript": "^5.7.0"
+  }
+}
